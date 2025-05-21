@@ -4,7 +4,7 @@
 ## [Desktop App](https://github.com/NightKoneko/veritas-app)
 - Official
   - `File → Launch Game`
-- Beta (Any option)
+- Beta (Pick ONE of these option)
   - `File → Launch Game`
   - `Tools → Spawn Server` after the game is running
 
