@@ -3,22 +3,17 @@
 # Disclaimer
 PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in compliance with these terms and by using this build on official servers you are accepting the risks of using this. This is intended to not mutate game state and only reads the data, and so there has not been any reported infractions while using this on official servers (as of July 2025 since March 2025). However, we cannot guarantee your safety from the publishers.
 
-# Usage Methods
-## DLL Preloading (Recommended)
-- Rename ``veritas.dll`` to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory.
+# Summary 
+The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#Loading](https://github.com/hessiser/veritas/wiki#shortcuts), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#Shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). Can also use clients for more detailed analysis, which can be found in [#Clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues or questions, consult [#Troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
 
-## [Desktop App](https://github.com/NightKoneko/veritas-app)
-- Official
-  - `File → Launch Game`
-- Beta (Pick ONE of these option)
-  - `File → Launch Game`
-  - `Tools → Spawn Server` after the game is running
+# Loading
+- Rename ``veritas.dll`` to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory where `StarRail.exe` is, and launch the game.
 
 # Clients
 ## [Firefly Analytics](https://sranalysis.kain.id.vn/)
 ![image](https://github.com/user-attachments/assets/a65c7149-47a8-4776-b0fb-903e13cc184a)
-
-## [Veritas App](https://github.com/NightKoneko/veritas-app)
+1. Click `Connection Setting` in the top headerbar.
+2. Click the `Connect` button, and it should display `Status: Connected`.
 
 # Shortcuts
 - `Ctrl` + `M` to toggle menu
@@ -36,3 +31,10 @@ PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in 
 
   If your mouse is hovering over the overlay, it will consume all mouse inputs. If the overlay is taking keyboard inputs, it will consume all keyboard inputs as well. Either move your mouse away or click around the overlay, or use the hide UI shortcut.
 
+- **Firefly Analytics is not connecting to the server.**
+
+  Try a different internet browser.
+
+- **Can I use this on the official servers**
+
+  You did not read the [#Disclaimer](https://github.com/hessiser/veritas/wiki#disclaimer). Please read again slowly and carefully.
