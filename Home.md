@@ -4,10 +4,10 @@
 PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in compliance with these terms and by using this build on official servers you are accepting the risks of using this. This is intended to not mutate game state and only reads the data, and so there has not been any reported infractions while using this on official servers (as of July 2025 since March 2025). However, we cannot guarantee your safety from the publishers.
 
 # Summary 
-The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#Loading](https://github.com/hessiser/veritas/wiki#shortcuts), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#Shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). Can also use clients for more detailed analysis, which can be found in [#Clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues or questions, consult [#Troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
+The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#Loading](https://github.com/hessiser/veritas/wiki#shortcuts), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#Shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). Can also use clients for more detailed analysis, which can be found in [#Clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues, questions, or crashes consult [#Troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
 
 # Loading
-- Download ``veritas.dll`` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory where `StarRail.exe` is, and launch the game. If you just directly came to this section and are still lost, the [#Summary](https://github.com/hessiser/veritas/wiki#summary) exists.
+- Download ``veritas.dll`` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#Summary](https://github.com/hessiser/veritas/wiki#summary) exists.
 
 # Clients
 ## [Firefly Analytics](https://sranalysis.kain.id.vn/)
@@ -38,6 +38,14 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 - **Can I use this on the official servers?**
 
   You did not read/understand the [#Disclaimer](https://github.com/hessiser/veritas/wiki#disclaimer). Please read again slowly and carefully.
+
+- **The in-game notification says veritas has been disabled.**
+
+  That means the DLL has become incompatible with the latest game version. Let us know, if we haven't been alerted already.
+
+- **The game just crashed.**
+
+  Do not restart the game, and attach `veritas.log.debug` either in the Discord or in [Issues](https://github.com/hessiser/veritas/issues). If you already restarted the game, try to replicate the crash and immediately attach the debug log.
 
 - **I don't understand. How do I-?**
 
