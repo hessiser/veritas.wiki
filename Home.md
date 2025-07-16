@@ -35,6 +35,10 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
   Try a different internet browser.
 
-- **Can I use this on the official servers**
+- **Can I use this on the official servers?**
 
   You did not read the [#Disclaimer](https://github.com/hessiser/veritas/wiki#disclaimer). Please read again slowly and carefully.
+
+- **I don't understand. How do I?**
+
+  We live in the 21st century and hopefully not in a region of the world where you're restricted from accessing LLMs like ChatGPT and DeepSeek. If you somehow did not resolve your issue by inputting this entire page to it, then we'll be happy to help so long as you attempted to :).
