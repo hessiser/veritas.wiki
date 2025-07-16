@@ -7,7 +7,7 @@ PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in 
 The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#Loading](https://github.com/hessiser/veritas/wiki#shortcuts), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#Shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). Can also use clients for more detailed analysis, which can be found in [#Clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues or questions, consult [#Troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
 
 # Loading
-- Rename ``veritas.dll`` to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory where `StarRail.exe` is, and launch the game.
+- Download ``veritas.dll`` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory where `StarRail.exe` is, and launch the game.
 
 # Clients
 ## [Firefly Analytics](https://sranalysis.kain.id.vn/)
