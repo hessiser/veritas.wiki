@@ -10,7 +10,7 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 - Download ``veritas.dll`` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to ``xluau.dll`` or ``astrolabe.dll`` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#Summary](https://github.com/hessiser/veritas/wiki#summary) exists.
 
 # Clients
-## [Firefly Analytics](https://sranalysis.kain.id.vn/)
+## [Firefly Analytics](https://sranalysis.kain.id.vn/) ([Mirror](https://sr-analysis.vercel.app/))
 ![image](https://github.com/user-attachments/assets/a65c7149-47a8-4776-b0fb-903e13cc184a)
 1. Click `Connection Setting` in the top headerbar.
 2. Click the `Connect` button, and it should display `Status: Connected`.
