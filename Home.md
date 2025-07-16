@@ -1,7 +1,7 @@
 # Welcome to the veritas wiki!
 
 # Disclaimer
-PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in compliance with these terms and by using this build on official servers you are accepting the risks of using this. This is intended to not mutate game state and only reads the data, and so there has not been any reported infractions while using this on official servers (as of July 2025 since March 2025). However, we cannot guarantee your safety from the publishers.
+PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in compliance with these terms and by using this build on official servers you are accepting the risks of using this. This is intended to not mutate game state and only reads the data, and so there has not been any reported infractions while using this on official servers (as of July 2025 since March 2025). However, we cannot guarantee your safety from the publishers. Battle data used with this plugin will be monitored.
 
 # Summary 
 The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#Loading](https://github.com/hessiser/veritas/wiki#shortcuts), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#Shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). Can also use clients for more detailed analysis, which can be found in [#Clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues, questions, or crashes consult [#Troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
