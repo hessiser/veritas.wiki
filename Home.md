@@ -18,7 +18,7 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 - `Ctrl` + `0` to reset zoom
 
 # Clients
-## [Firefly Analytics](https://sranalysis.kain.id.vn/) ([Mirror](https://sr-analysis.vercel.app/))
+## [Firefly Analytics](https://sranalysis.kain.id.vn/) ([Mirror](https://sr-analysis.vercel.app/)) by [AzenKain](https://github.com/AzenKain/)
 ![image](https://github.com/user-attachments/assets/a65c7149-47a8-4776-b0fb-903e13cc184a)
 1. Click `Connection Setting` in the top headerbar.
 2. Click the `Connect` button, and it should display `Status: Connected`.
