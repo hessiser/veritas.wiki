@@ -8,6 +8,8 @@ PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in 
 The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#loading](https://github.com/hessiser/veritas/wiki#loading), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). When the DLL is loaded, clients can be used for more detailed analysis, which can be found in [#clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues, questions, or crashes consult [#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
 
 # Loading
+🟡 WARNING: Never load DLLs from untrusted sources.
+
 - Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
 # Shortcuts
@@ -48,6 +50,10 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 - **The game just crashed.**
 
   Do not restart the game, and attach `veritas.log.debug` either in the Discord or in [Issues](https://github.com/hessiser/veritas/issues). If you already restarted the game, try to replicate the crash and immediately attach the debug log.
+
+- Flagged as a virus
+
+  Build releases are automated and uploaded by Github Actions. As the end user, you can verify this by checking the [release metadata](https://api.github.com/repos/hessiser/veritas/releases/latest) and checking that the the `login` is `github-actions[bot]`. The plugin uses code that viruses often use but not in maliciously.
 
 - **I don't understand. How do I-?**
 
