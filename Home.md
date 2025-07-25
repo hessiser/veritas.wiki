@@ -8,7 +8,7 @@ PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in 
 The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#loading](https://github.com/hessiser/veritas/wiki#loading), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). When the DLL is loaded, clients can be used for more detailed analysis, which can be found in [#clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues, questions, or crashes consult [#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
 
 # Loading
-🟡 WARNING: Never load DLLs from untrusted sources.
+🟡 WARNING: Never load DLLs from unknown sources.
 
 - Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
@@ -53,7 +53,7 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
 - **Flagged as a virus.**
 
-  You can verify the authenticity of a release by checking the [release metadata](https://api.github.com/repos/hessiser/veritas/releases/latest), ensuring that the `login` used was `github-actions[bot]`. That confirms the build was created from the public repository and has not been tampered with. The plugin uses techniques that are often used maliciously by viruses, which is why it gets flagged. Thus, download ONLY from this repo or [Nushen's fork](https://github.com/NuShen1337/DamageLogger) and not unknown sources.
+  You can verify the authenticity of a release by checking the [release metadata](https://api.github.com/repos/hessiser/veritas/releases/latest), ensuring that the `login` used was `github-actions[bot]`. That confirms the build was created from the public repository and has not been tampered with. The plugin uses techniques that are often used maliciously, which may cause it to be flagged as a virus. **For your safety, only download releases from this repository or from [Nushen's fork](https://github.com/NuShen1337/DamageLogger)**. Avoid downloading from unknown sources.
 
 - **I don't understand. How do I-?**
 
