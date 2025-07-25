@@ -51,9 +51,9 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
   Do not restart the game, and attach `veritas.log.debug` either in the Discord or in [Issues](https://github.com/hessiser/veritas/issues). If you already restarted the game, try to replicate the crash and immediately attach the debug log.
 
-- **Flagged as a virus**
+- **Flagged as a virus.**
 
-  Build releases are automated and uploaded by Github Actions. As the end user, you can verify this by checking the [release metadata](https://api.github.com/repos/hessiser/veritas/releases/latest) and checking that the the `login` is `github-actions[bot]`. The plugin uses code that viruses often use but not in maliciously.
+  You can verify the authenticity of a release by checking the [release metadata](https://api.github.com/repos/hessiser/veritas/releases/latest), ensuring that the `login` used was `github-actions[bot]`. That confirms the build was created from the public repository and has not been tampered with. The plugin uses techniques that are often used maliciously by viruses, which is why it gets flagged. Thus, download ONLY from this repo or [Nushen's fork](https://github.com/NuShen1337/DamageLogger) and not unknown sources.
 
 - **I don't understand. How do I-?**
 
