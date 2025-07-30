@@ -31,6 +31,24 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
   Disable any other apps that uses an overlay with the game (e.g. Discord) and restart the game.
 
+- **The in-game overlay is not being recorded by Open Broadcaster Software Studio (OBS Studio).**
+
+  1. Run OBS with administrator privileges.
+
+  2. <img width="1067" height="755" alt="image" src="https://github.com/user-attachments/assets/3fc1ced6-b852-4f31-b657-c50496b709e3" />
+
+     - **If creating a new capture**:  
+       In the `Sources` dock window, click the `Add Source` button and click the `Game Capture` menu button.  
+       In the `Create/Select Source` popup modal window, click the `Ok` button to go to the `Properties for 'Game Capture'` window.  
+       Configure the `Mode` dropdown box to your preference.
+
+     - **If modifying an existing capture**:  
+       In the `Sources` dock window, click the `Open Source Properties` button to open the `Properties for 'Game Capture'` window.
+
+  3. <img width="722" height="610" alt="image" src="https://github.com/user-attachments/assets/e2c6e2dc-9db0-4069-8967-f368b57e0f86" />
+
+       In the `Properties for 'Game Capture'` window, scroll down and enable the `Capture third-party overlays (such as steam)` checkbox and click the `Ok` button to save the properties.
+
 - **The game is not processing keyboard/mouse inputs.**
 
   If your mouse is hovering over the overlay, it will consume all mouse inputs. If the overlay is taking keyboard inputs, it will consume all keyboard inputs as well. Either move your mouse away or click around the overlay, or use the hide UI shortcut.
