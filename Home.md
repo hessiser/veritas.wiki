@@ -35,7 +35,7 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
   1. Run OBS with administrator privileges.
 
-  2. <img width="1067" height="754.5" alt="image" src="https://github.com/user-attachments/assets/3fc1ced6-b852-4f31-b657-c50496b709e3" />
+  2. <img width="750" height="530" alt="image" src="https://github.com/user-attachments/assets/3fc1ced6-b852-4f31-b657-c50496b709e3" />
 
      - **If creating a new capture**:  
        In the `Sources` dock window, click the `Add Source` button and click the `Game Capture` menu button.  
