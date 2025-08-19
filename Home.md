@@ -53,6 +53,10 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
   If your mouse is hovering over the overlay, it will consume all mouse inputs. If the overlay is taking keyboard inputs, it will consume all keyboard inputs as well. Either move your mouse away or click around the overlay, or use the hide UI shortcut.
 
+- **How do I reset my graphs?**
+
+  Double-click the graph to reset. Alternatively, can delete `persistence` in `appdata/local/veritas/data` and restart.
+
 - **Firefly Analytics is not connecting to the server.**
 
   Try a different internet browser.
