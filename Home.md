@@ -10,6 +10,8 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 # Loading
 🟡 WARNING: Never load DLLs from unknown sources.
 
+  *If you are loading for the official client, review [this](https://github.com/hessiser/veritas/issues/29#issuecomment-3214963773) as a temporary fix for now*
+
 - Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
 # Shortcuts
