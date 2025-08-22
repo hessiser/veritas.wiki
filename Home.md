@@ -10,8 +10,11 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 # Loading
 🟡 WARNING: Never load DLLs from unknown sources.
 
-  *If you are loading for the official client, review [this](https://github.com/hessiser/veritas/issues/29#issuecomment-3214963773) as a temporary fix for now*
+## Official servers
+- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it to `library.dll`. Read the instructions of [genshin-utility](https://github.com/lanylow/genshin-utility) CAREFULLY, and then download the zip archive. Unzip the archive, replace the `library.dll` with this DLL inside the folder. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
+
+## Private Servers
 - Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
 # Shortcuts
