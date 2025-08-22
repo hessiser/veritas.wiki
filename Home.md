@@ -1,4 +1,4 @@
-# Welcome to the veritas wiki! [主页](https://github.com/hessiser/veritas/wiki/CN-Home)
+# Welcome to the veritas wiki!
 ![image](https://github.com/user-attachments/assets/ce817971-ac0d-460c-bb03-0b10eda7b090)
 
 # Disclaimer
