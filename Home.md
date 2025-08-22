@@ -8,14 +8,13 @@ PLEASE REVIEW Section 3.IV of the Terms of Services of the game. This is not in 
 The game needs to load the DLL for the overlay, similar to how Discord does its overlay. When the DLL has been loaded, like instructed in [#loading](https://github.com/hessiser/veritas/wiki#loading), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). When the DLL is loaded, clients can be used for more detailed analysis, which can be found in [#clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues, questions, or crashes consult [#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
 
 # Loading
-🟡 WARNING: Never load DLLs from unknown sources.
+🟡 WARNING: Never load DLLs from unknown sources. If you just directly came to this section and are still lost after reading, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
 ## Official servers
-- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it to `library.dll`. Read the instructions of [genshin-utility](https://github.com/lanylow/genshin-utility) CAREFULLY, and then download the zip archive. Unzip the archive, replace the `library.dll` with this DLL inside the folder. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
-
+- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases). Read the instructions of [genshin-utility](https://github.com/lanylow/genshin-utility) CAREFULLY, and then download the zip archive. Unzip the archive, and inside the folder, replace the `library.dll` with this DLL by renaming it to that.
 
 ## Private Servers
-- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched. If you just directly came to this section and are still lost, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
+- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched.
 
 # Shortcuts
 - `Ctrl` + `M` to toggle menu
