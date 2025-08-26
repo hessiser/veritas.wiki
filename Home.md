@@ -11,7 +11,7 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 🟡 WARNING: Never load DLLs from unknown sources. If you just directly came to this section and are still lost after reading, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
 
 ## Method #1 (Recommended for Official Servers)
-Some of you have been getting an `[Error] Client is damaged, please reinstall the client.` window, and so, you must now load this way. If you aren't encountering this issue, you can continue with [method #2](https://github.com/hessiser/veritas/wiki/Home/#method-2-recommended-for-private-servers).
+Some of you have been getting an `[Error] Client is damaged, please reinstall the client.` window, and so, you must now load this way. Do not put anything in the game folder. It will not work. If you aren't encountering this issue, you can continue with [method #2](https://github.com/hessiser/veritas/wiki/Home/#method-2-recommended-for-private-servers).
 
 - Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases). Read the instructions of [genshin-utility](https://github.com/lanylow/genshin-utility) CAREFULLY, and then download the zip archive. Unzip the archive, and inside the folder, replace the `library.dll` with this DLL by renaming it to that. Follow genshin-utility's instructions to load.
 
