@@ -78,7 +78,7 @@ The game needs to load the DLL for the overlay, similar to how Discord does its 
 
 - **The game just crashed.**
 
-  Do not restart the game, and attach `veritas.log.debug` either in the Discord or in [Issues](https://github.com/hessiser/veritas/issues). If you already restarted the game, try to replicate the crash and immediately attach the debug log.
+  Do not restart the game, and attach `veritas.log.debug` either in the Discord or in [Issues](https://github.com/hessiser/veritas/issues). Please use the existing issues template WITH a title. This helps provide keywords to be searched for. If you already restarted the game, try to replicate the crash and immediately attach the debug log.
 
 - **Flagged as a virus.**
 
