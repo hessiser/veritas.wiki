@@ -3,7 +3,7 @@
 
 # Disclaimer
 > [!NOTE]
-tl;dr: They are not looking to give any infractions for using this and are neutral about its operation since it doesn't modify the game state and just reads the data. They don't give infractions anymore if anticheat is triggered due to it previously being highly stringent and anti-consumer (refer to incidents of false-positive bans during the release period of the game alienating users). Infractions are only given out when they detect abnormal behavior on their game servers, which this software cannot cause. The risk of an infraction for using this is virtually zero.
+tl;dr: They are not looking to give any infractions for using this and are neutral about its operation since it doesn't modify the game state and just reads the data. They don't give infractions anymore if anticheat is triggered due to it previously being highly stringent and anti-consumer (refer to incidents of false-positive bans during the release period of the game alienating users). Infractions are only given out when they detect abnormal behavior on their game servers, which this software cannot cause. The risk of an infraction for using this is virtually zero. We use this on official servers.
 
 This is not technically in compliance with the Terms of Services of the game, and by using this build on official servers, you are accepting the risks. However, this is intended to not mutate game state and only reads the data, and so there has not been any reported infractions while using this on official servers (Dec 2025). However, we cannot guarantee your safety from the publishers. At the very most, there are actual DLL cheats that are more popular on GitHub that are actively being used on official servers for your information.
 
