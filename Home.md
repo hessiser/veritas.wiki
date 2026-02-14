@@ -1,26 +1,66 @@
-# Welcome to the veritas wiki!
-![image](https://github.com/user-attachments/assets/ce817971-ac0d-460c-bb03-0b10eda7b090)
+> [!WARNING]
+The risk of receiving an infraction for using this and similar software is considered extremely low given server-client validation is easier to verify compared to an open-world game. While the application is implemented as a DLL that is loaded into the game process. Its function is limited to reading data.
+That said, this software does not comply with the game’s Terms of Service. By using it on official servers, you acknowledge and accept any associated risks. We cannot guarantee immunity from enforcement action by the publisher.
 
-# Disclaimer
-> [!NOTE]
-tl;dr: They are not looking to give any infractions for using this and are neutral about its operation since it doesn't modify the game state and just reads the data. They don't give infractions anymore if anticheat is triggered due to it previously being highly stringent and anti-consumer (refer to incidents of false-positive bans during the release period of the game alienating users). Infractions are only given out when they detect abnormal behavior on their game servers, which this software cannot cause. The risk of an infraction for using this is virtually zero. And yes, we ourselves use this on official servers.
-
-This is not technically in compliance with the Terms of Services of the game, and by using this build on official servers, you are accepting the risks. However, this is intended to not mutate game state and only reads the data, and so there has not been any reported infractions while using this on official servers (Dec 2025). However, we cannot guarantee your safety from the publishers. At the very most, there are actual DLL cheats that are more popular on GitHub that are actively being used on official servers for your information.
-
-We do not know the thinking of this small indie company, but they do not seem to care for anything operating on this level. It does not make sense for them to remove potential consumers over this because it doesn't affect the game operation in a way that affects their revenue. Cosmetic mods and memory modifications that do give unfair advantages are the ones that can affect revenue, and thus are the ones prone to receiving infractions.
 
 # Overview [![veritas](https://img.shields.io/badge/veritas-Discord-%235865F2.svg)](https://discord.gg/Y9kSnPk95H) [![GitHub Releases](https://img.shields.io/github/downloads/hessiser/veritas/total.svg)]()
-The game needs to load the DLL for the overlay. When the DLL has been loaded, like instructed in [#loading](https://github.com/hessiser/veritas/wiki#loading), there will be a notification in-game, which indicates the DLL has been loaded and the server has started. To access the features of the DLL, use the shortcut `Ctrl` + `M`. Additional shortcuts can be found in [#shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts). When the DLL is loaded, clients can be used for more detailed analysis, which can be found in [#clients](https://github.com/hessiser/veritas/wiki#clients). If there are any issues, questions, or crashes consult [#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting) first.
+## Loading the Overlay
+
+The overlay requires the DLL to be loaded into the game process.  
+After following the instructions in **[#loading](https://github.com/hessiser/veritas/wiki#loading)**, you will see an in-game notification confirming that the DLL has been successfully loaded and the server component has started.
+
+## Opening the Overlay
+
+Press **Ctrl + M** to access the overlay.  
+A complete list of keybindings is available in **[#shortcuts](https://github.com/hessiser/veritas/wiki#shortcuts)**.
+
+## Clients
+
+Once the DLL is loaded, clients can be used for more detailed analysis.  
+See **[#clients](https://github.com/hessiser/veritas/wiki#clients)** for more information.
+
+## Troubleshooting
+
+If you encounter any issues, crashes, or have questions, please review  
+**[#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting)** before seeking additional support.
 
 # Loading
 > [!CAUTION]
-Never load DLLs from unknown sources. If you just directly came to this section and are still lost after reading, the [#overview](https://github.com/hessiser/veritas/wiki#overview) exists.
+Never load DLLs from unknown sources.
 
 ## Method 1
-- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched.
-- If you are experiencing `[Error] Client is damaged, please reinstall the client.` window, download this [DLL](https://github.com/hessiser/railway/releases/tag/0.1.0) and place in the game directory where `StarRail.exe` is as well. If that doesn't work, follow Method 2
+### 1. Install the Loader
+
+1. Navigate to the releases page and download the [DLL](https://github.com/hessiser/railway/releases).
+
+2. Locate your game installation directory — this is the folder containing `StarRail.exe`.
+
+3. Extract the downloaded files directly into the same directory where `StarRail.exe` is located.
+
+---
+
+### 2. Install the Plugin
+
+1. Inside the same directory as `StarRail.exe`, create a new folder named `plugins`.
+
+2. Navigate to the plugin releases page and download the [DLL](https://github.com/hessiser/orexis/releases).
+
+3. Place the downloaded `.dll` file inside the `plugins` folder you created.
+
+Your directory structure should look similar to:
+
+```
+StarRail.exe
+<other game files>
+umpdc.dll
+plugins/
+    veritas.dll
+```
 
 ## Method 2
+- Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched.
+
+## Method 3
 - Do not put anything in the game folder; it will not work. Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases). Read the instructions of [genshin-utility](https://github.com/lanylow/genshin-utility) CAREFULLY, and then download the zip archive. Unzip the archive, and inside the folder, replace the `library.dll` with this DLL by renaming it to that. Follow genshin-utility's instructions to load.
 
 # Shortcuts
