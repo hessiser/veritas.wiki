@@ -28,6 +28,9 @@ If you encounter any issues, crashes, or have questions, please review
 > [!CAUTION]
 Never load DLLs from unknown sources.
 
+> [!NOTE]
+If experiencing `[Error] Client is damaged, please reinstall the client.` window, download this [DLL](https://github.com/hessiser/railway/releases/) and place in the game directory where `StarRail.exe` is as well.
+
 ## Method 1
 ### 1. Install the Loader
 
@@ -43,7 +46,7 @@ Never load DLLs from unknown sources.
 
 1. Inside the same directory as `StarRail.exe`, create a new folder named `plugins`.
 
-2. Navigate to the plugin releases page and download the [DLL](https://github.com/hessiser/orexis/releases).
+2. Navigate to the plugin releases page and download the [DLL](https://github.com/hessiser/veritas/releases).
 
 3. Place the downloaded `.dll` file inside the `plugins` folder you created.
 
