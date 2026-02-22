@@ -30,7 +30,7 @@ If you encounter any issues, crashes, or have questions, please review
 ## Orexis
 Tired of manually changing relics in-game? Wished relic loadouts existed? Look no further then! Here is [Orexis](https://github.com/hessiser/orexis)!
 
-https://github.com/user-attachments/assets/024b714c-229f-4772-8cc3-c809ab53356d
+https://private-user-images.githubusercontent.com/204115510/553277227-df9e8482-bd21-4660-a418-b2676fd4ff68.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzE4MDQ4NjQsIm5iZiI6MTc3MTgwNDU2NCwicGF0aCI6Ii8yMDQxMTU1MTAvNTUzMjc3MjI3LWRmOWU4NDgyLWJkMjEtNDY2MC1hNDE4LWIyNjc2ZmQ0ZmY2OC5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyMlQyMzU2MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yZDQ4N2QwMTM5M2MxY2VmZDJhZDZhMTkzMmY4ODIzMzcyMmUyMmZlOTdlMDBkNzIwZDJlYzJlODE4MzhmZDcyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.8sOwzYgSHxF690piZO0xHa51LNHaLkfk0UJk8q3-cCk
 
 # Loading
 > [!CAUTION]
