@@ -39,6 +39,10 @@ Never load DLLs from unknown sources.
 > [!NOTE]
 If experiencing `[Error] Client is damaged, please reinstall the client.` window, download this [DLL](https://github.com/hessiser/railway/releases/) and place in the game directory where `StarRail.exe` is as well.
 
+> [!TIP]
+Need help understanding game client version? Revision 5X, X being any number, means it is a beta client. Revision 0 is a production client. The beta happening at the same time as the production servers live uses the same major and minor versioning but differ in the revision version. Here's an example:\
+MAJOR.MINOR.REVISION (e.g. 3.4.50; 3 - MAJOR; 4 - MINOR; 50 - REVISION).
+
 ## Method 1
 ### 1. Install the Loader
 
