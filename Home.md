@@ -23,14 +23,7 @@ See **[#clients](https://github.com/hessiser/veritas/wiki#clients)** for more in
 
 ## Troubleshooting
 
-If you encounter any issues, crashes, or have questions, please review  
-**[#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting)** before seeking additional support.
-
-# More From Our Team
-## Orexis
-Tired of manually changing relics in-game? Wished relic loadouts existed? Look no further then! Here is [Orexis](https://github.com/hessiser/orexis)!
-
-https://private-user-images.githubusercontent.com/204115510/553277227-df9e8482-bd21-4660-a418-b2676fd4ff68.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzE4MDQ4NjQsIm5iZiI6MTc3MTgwNDU2NCwicGF0aCI6Ii8yMDQxMTU1MTAvNTUzMjc3MjI3LWRmOWU4NDgyLWJkMjEtNDY2MC1hNDE4LWIyNjc2ZmQ0ZmY2OC5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyMlQyMzU2MDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yZDQ4N2QwMTM5M2MxY2VmZDJhZDZhMTkzMmY4ODIzMzcyMmUyMmZlOTdlMDBkNzIwZDJlYzJlODE4MzhmZDcyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.8sOwzYgSHxF690piZO0xHa51LNHaLkfk0UJk8q3-cCk
+If you encounter any issues, crashes, or have questions, please review **[#troubleshooting](https://github.com/hessiser/veritas/wiki#troubleshooting)** before seeking additional support.
 
 # Loading
 > [!CAUTION]
@@ -40,8 +33,7 @@ Never load DLLs from unknown sources.
 If experiencing `[Error] Client is damaged, please reinstall the client.` window, download this [DLL](https://github.com/hessiser/railway/releases/) and place in the game directory where `StarRail.exe` is as well.
 
 > [!TIP]
-Need help understanding game client version? Revision 5X, X being any number, means it is a beta client. Revision 0 is a production client. The beta that concurrently occurs with the production servers uses the same major and minor versioning but differ in the revision version. Here's an example:\
-MAJOR.MINOR.REVISION (e.g. 3.4.50; 3 - MAJOR; 4 - MINOR; 50 - REVISION).
+Unsure what version to download? Refer to [#versioning](https://github.com/hessiser/veritas/wiki#versioning) and [#compatibility-check](https://github.com/hessiser/veritas/wiki#compatibility-check)
 
 ## Method 1
 ### 1. Install the Loader
@@ -76,7 +68,7 @@ plugins/
 - Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases) and rename it either to `xluau.dll` or `astrolabe.dll` and place in the game directory where `StarRail.exe` is. The DLL will be loaded when the game is launched.
 
 ## Method 3
-- Do not put anything in the game folder; it will not work. Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases). Read the instructions of [genshin-utility](https://github.com/lanylow/genshin-utility) CAREFULLY, and then download the zip archive. Unzip the archive, and inside the folder, replace the `library.dll` with this DLL by renaming it to that. Follow genshin-utility's instructions to load.
+- Do not put anything in the game folder; it will not work. Download `veritas.dll` from [Releases](https://github.com/hessiser/veritas/releases). Download [veritas-app.zip](https://github.com/user-attachments/files/27464334/veritas-app.zip). Unzip the archive, and inside the folder, move `veritas.dll` there. In `config.json`, make sure the path value of the key `game_path` matches your game's path. Launch the executable, and the game will launch.
 
 # Shortcuts
 - `Ctrl` + `M` to toggle menu
@@ -91,7 +83,26 @@ plugins/
 1. Click `Connection Setting` in the top headerbar.
 2. Click the `Connect` button, and it should display `Status: Connected`.
 
-## veritas-app (🪦In loving memory🪦 20XX-2025)
+# Versioning
+
+Game versions follow the format `MAJOR.MINOR.REVISION` (e.g. `3.4.50`).
+
+- `REVISION = 0` → Production client  
+- `REVISION ≥ 50` → Beta client builds  
+
+Beta and production clients may share the same MAJOR.MINOR version but differ in REVISION.
+
+---
+
+# Compatibility Check
+
+When you launch the game, check the version string in the **bottom-left corner** (e.g. `OSPRODWin4.2.0_...; Game: 4.2.0`).
+
+Compare the **Game version** with the supported version range listed in the plugin release notes.
+
+- If your version is **within the supported range**, the plugin should work.
+- If it is **outside the supported range**, you are using the wrong plugin version.
+
 # Troubleshooting
 - **The in-game overlay is not showing.**
 
@@ -146,6 +157,3 @@ plugins/
 - **I don't understand. How do I-?**
 
   We live in the 21st century and hopefully not in a region of the world where you're restricted from accessing LLMs like ChatGPT and DeepSeek. If you somehow did not resolve your issue by inputting this entire page to it or using a search engine like Google Chrome for a lower energy cost, then we'll be happy to help so long as you attempted to 😊.
-
-# Afterword
-A special thanks to the developers and [referenced](https://github.com/hessiser/veritas/blob/main/REFERENCES.md) works that made this possible. This project was conceived in a day of me having the [idea](https://streamable.com/y87nfq) on March 18, 2025, which is 3 years since I wrote something. It was an idea that I thought someone more capable than me would have done already. I told myself, "If I couldn't do this in one day, then it was clear that others tried; thus, it was not remotely possible." Well, I ended up surprising myself, as you see here! Be the change you want to see 😊.
