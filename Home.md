@@ -1,6 +1,3 @@
-
-<p align="center"><img width="720" height="450" src="https://private-user-images.githubusercontent.com/204115510/468479629-ce817971-ac0d-460c-bb03-0b10eda7b090.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzE2NjI1ODgsIm5iZiI6MTc3MTY2MjI4OCwicGF0aCI6Ii8yMDQxMTU1MTAvNDY4NDc5NjI5LWNlODE3OTcxLWFjMGQtNDYwYy1iYjAzLTBiMTBlZGE3YjA5MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjIxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIyMVQwODI0NDhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jOTczM2Y5ZmU1YTU4MmJmOGZkODY5NWZjZjIwNmU0ODRkZmYxMjdiY2Q1ZjQ5OGRiYjU0ZDVmMzY1NjAxZWZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.Da7bqdmLo0nNgjkOcHDXjiRYdpBy_M7S-ZnV5CtpbwM" /></p>
-
 > [!WARNING]
 The risk of receiving an infraction for using this and similar software is considered extremely low given server-client validation is easier to verify compared to an open-world game. However, there have been no documented reports of infractions using such softwares. While the application is implemented as a DLL that is loaded into the game process. Its function is limited to reading data.\
 That said, this software does not comply with the game’s Terms of Service. By using it on official servers, you acknowledge and accept any associated risks. We cannot guarantee immunity from enforcement action by the publisher.
@@ -34,6 +31,20 @@ If experiencing `[Error] Client is damaged, please reinstall the client.` window
 
 > [!TIP]
 Unsure what version to download? Refer to [#versioning](https://github.com/hessiser/veritas/wiki#versioning) and [#compatibility-check](https://github.com/hessiser/veritas/wiki#compatibility-check)
+
+## Locating game folder
+
+### HoyoPlay
+
+<p align="center"><img width="322" height="245" alt="image" src="https://github.com/user-attachments/assets/2f44899e-9ad8-4bea-848f-5be4fbd42ded" /></p>
+
+1. Hover over the hamburger menu icon next to `Start Game`, then click `Game Settings`.  
+2. In the popup, under the `Game Directory` section, you will see the exact game installation directory.
+
+### Desktop / Startup Shortcut
+
+1. Right-click the `Honkai: Star Rail` shortcut (on your desktop or in the search/start menu), then select `Open file location`.  
+2. From there, navigate to `games/Star Rail Games`.
 
 ## Method 1
 ### 1. Install the Loader
